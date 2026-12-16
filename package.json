@@ -22,7 +22,7 @@
     "@types/jest": "^27.0.2",
     "conventional-changelog-conventionalcommits": "^5.0.0",
     "eslint": "^7.32.0",
-    "glob": "^7.2.0",
+    "glob": "^14.0.6",
     "jest": "^27.3.1",
     "jest-circus": "^27.3.1",
     "prettier": "^2.4.1",
